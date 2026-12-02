@@ -1,0 +1,7 @@
+# Controller settings used for the reported results (grid search on the 20 dev images).
+# Usage: --set @configs/tuned.yaml
+controller:
+  w_user: 0.6
+  tau_tight: 0.7
+  tau_loose: 0.6
+  dilate_tokens: 4
